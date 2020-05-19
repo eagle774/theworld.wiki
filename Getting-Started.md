@@ -1,1 +1,1 @@
-Click the gather wood button. 
+Click the [gather wood](https://github.com/eagle774/theworld/wiki/Wood) button. 
