@@ -1,0 +1,1 @@
+Wood is the basic resource of the game. It is the first resource you will ever find. Wood is used in a few early stage machines but quickly drops out of use except for barns. Wood is much easier to get with a robot.
