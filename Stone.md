@@ -1,0 +1,1 @@
+Stone is a resource that you get pretty early on, but unlike wood, stone is used throughout the whole game, right up until the very end. It's very important to have a good stone production, but luckily droids can mine this resource for you.
